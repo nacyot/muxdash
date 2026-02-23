@@ -1,0 +1,24 @@
+---
+source: tests/snapshot_test.rs
+expression: output
+---
+ muxdash                                  *work ?wait +done 
+ Sessions ──────────────────────────────────────────────────
+ ▾ Bookalpi (2)                                             
+   ● bookalp┌ Help ────────────────────────────┐            
+   ○ bookalp│ muxdash - Keybindings            │            
+ ▾ Homelab (│                                  │            
+   ○ homelab│ ↑/↓       Move selection         │            
+ ▾ Other (1)│ Enter     Switch to session / Tog│            
+   ○ work   │ /         Search sessions        │            
+            │ Esc       Cancel search / Close p│            
+ Preview ───│ Tab       Collapse/expand categor│────────────
+(no preview)│ c         Create new session     │            
+            │ x         Kill selected session  │            
+            │ R         Rename selected session│            
+            │ r         Force refresh          │            
+            │ ?         Toggle this help       │            
+            └──────────────────────────────────┘            
+                                                            
+                                                            
+ Esc/?:Close

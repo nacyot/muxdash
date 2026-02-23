@@ -1,0 +1,19 @@
+---
+source: tests/snapshot_test.rs
+expression: output
+---
+ muxdash                        *work ?wait +done 
+ Sessions ────────────────────────────────────────
+ (no sessions)                                    
+                                                  
+                                                  
+                                                  
+                                                  
+                                                  
+ Preview ─────────────────────────────────────────
+(no preview)                                      
+                                                  
+                                                  
+                                                  
+                                                  
+ ↑↓:Move  ←→:Fold(x2=All)  Enter:Focus/Switch  /:S

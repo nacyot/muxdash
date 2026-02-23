@@ -1,0 +1,24 @@
+---
+source: tests/snapshot_test.rs
+expression: output
+---
+ muxdash                        *work ?wait +done 
+ Sessions ────────────────────────────────────────
+ ▾ Bookalpi (2)                                   
+   ● bookalpi-web                                 
+   ○ bookalpi-api                                 
+ ▾ Homelab (1)                                    
+   ○ homelab-nas                                  
+ ▾ Other (1)                                      
+   ○ work                                         
+                                                  
+ Preview ─────────────────────────────────────────
+(no preview)                                      
+                                                  
+                                                  
+                                                  
+                                                  
+                                                  
+                                                  
+                                                  
+ ↑↓:Move  ←→:Fold(x2=All)  Enter:Focus/Switch  /:S

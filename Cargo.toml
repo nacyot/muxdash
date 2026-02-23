@@ -1,0 +1,18 @@
+[package]
+name = "muxdash"
+version = "0.1.0"
+edition = "2021"
+description = "tmux session dashboard - manage and monitor tmux sessions from a TUI"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+clap = { version = "4", features = ["derive"] }
+toml = "0.8"
+serde = { version = "1", features = ["derive"] }
+dirs = "6"
+tempfile = "3"
+serde_json = "1"
+
+[dev-dependencies]
+insta = "1"
